@@ -1,0 +1,11 @@
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\bin\Debug\net8.0\ClinicBoard.Domain.deps.json
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\bin\Debug\net8.0\ClinicBoard.Domain.dll
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\bin\Debug\net8.0\ClinicBoard.Domain.pdb
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\obj\Debug\net8.0\ClinicBoard.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\obj\Debug\net8.0\ClinicBoard.Domain.AssemblyInfoInputs.cache
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\obj\Debug\net8.0\ClinicBoard.Domain.AssemblyInfo.cs
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\obj\Debug\net8.0\ClinicBoard.Domain.csproj.CoreCompileInputs.cache
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\obj\Debug\net8.0\ClinicBoard.Domain.dll
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\obj\Debug\net8.0\refint\ClinicBoard.Domain.dll
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\obj\Debug\net8.0\ClinicBoard.Domain.pdb
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Domain\obj\Debug\net8.0\ref\ClinicBoard.Domain.dll

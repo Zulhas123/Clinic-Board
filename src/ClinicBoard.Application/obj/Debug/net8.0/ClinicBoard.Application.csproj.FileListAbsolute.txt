@@ -1,0 +1,15 @@
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\bin\Debug\net8.0\ClinicBoard.Application.deps.json
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\bin\Debug\net8.0\ClinicBoard.Application.dll
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\bin\Debug\net8.0\ClinicBoard.Application.pdb
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\bin\Debug\net8.0\ClinicBoard.Domain.dll
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\bin\Debug\net8.0\ClinicBoard.Domain.pdb
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ClinicBoard.Application.csproj.AssemblyReference.cache
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ClinicBoard.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ClinicBoard.Application.AssemblyInfoInputs.cache
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ClinicBoard.Application.AssemblyInfo.cs
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ClinicBoard.Application.csproj.CoreCompileInputs.cache
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ClinicBo.C0A2549B.Up2Date
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ClinicBoard.Application.dll
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\refint\ClinicBoard.Application.dll
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ClinicBoard.Application.pdb
+E:\My Files\projects\Clinic Board\src\ClinicBoard.Application\obj\Debug\net8.0\ref\ClinicBoard.Application.dll

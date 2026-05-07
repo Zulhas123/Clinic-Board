@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ClinicBoard.Application/ClinicBoard.Application.csproj" />
+    <Project Path="src/ClinicBoard.Domain/ClinicBoard.Domain.csproj" />
+    <Project Path="src/ClinicBoard.Infrastructure/ClinicBoard.Infrastructure.csproj" />
+    <Project Path="src/ClinicBoard.Web/ClinicBoard.Web.csproj" />
+  </Folder>
+</Solution>

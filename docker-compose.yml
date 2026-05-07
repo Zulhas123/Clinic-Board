@@ -1,0 +1,31 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: clinicboard-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "Your_password123"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+
+  web:
+    build:
+      context: .
+      dockerfile: src/ClinicBoard.Web/Dockerfile
+    container_name: clinicboard-web
+    environment:
+      ASPNETCORE_URLS: "http://+:8080"
+      ConnectionStrings__SqlServer: "Server=sqlserver,1433;Database=ClinicBoard;User Id=sa;Password=Your_password123;TrustServerCertificate=True"
+      Jwt__Issuer: "ClinicBoard"
+      Jwt__Audience: "ClinicBoard"
+      Jwt__SigningKey: "replace-me-with-a-long-secret-at-least-32-chars"
+    ports:
+      - "8080:8080"
+    depends_on:
+      - sqlserver
+
+volumes:
+  sqlserver_data:
+

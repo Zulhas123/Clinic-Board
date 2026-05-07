@@ -1,0 +1,49 @@
+@model ClinicBoard.Web.Models.Import.ImportResultViewModel
+@{
+    ViewData["Title"] = "Import result";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <div>
+        <h1 class="h4 mb-0">@Model.Title</h1>
+        <div class="text-muted small">Completed</div>
+    </div>
+    <a class="btn btn-outline-secondary" asp-controller="Dashboard" asp-action="Index">Back to dashboard</a>
+</div>
+
+<div class="row g-3 mb-3">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="text-muted small">Rows read</div>
+                <div class="display-6">@Model.RowsRead</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="text-muted small">Rows inserted</div>
+                <div class="display-6">@Model.RowsInserted</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.Errors.Count > 0)
+{
+    <div class="alert alert-warning">
+        <div class="fw-semibold mb-2">Some rows could not be imported:</div>
+        <ul class="mb-0">
+            @foreach (var error in Model.Errors.Take(20))
+            {
+                <li>@error</li>
+            }
+        </ul>
+    </div>
+}
+else
+{
+    <div class="alert alert-success">Import completed without errors.</div>
+}
+

@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Import utilization";
+}
+
+<h1 class="h4">Import utilization CSV</h1>
+<p class="text-muted small mb-3">Columns: Date, Organization, EquipmentType(CT/MRI), Count</p>
+
+<form asp-action="Utilization" method="post" enctype="multipart/form-data" class="card card-body shadow-sm">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3">
+        <input type="file" name="file" class="form-control" accept=".csv,text/csv" />
+    </div>
+    <button class="btn btn-primary">Import</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+

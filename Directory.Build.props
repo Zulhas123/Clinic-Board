@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <!--
+      The installed .NET SDK in this environment is missing workload locator SDK folders.
+      Disabling the workload resolver avoids MSB4276 during restore/build.
+    -->
+    <MSBuildEnableWorkloadResolver>false</MSBuildEnableWorkloadResolver>
+    <!-- Work around static-graph restore issues in this environment -->
+    <RestoreUseStaticGraphEvaluation>false</RestoreUseStaticGraphEvaluation>
+  </PropertyGroup>
+</Project>
